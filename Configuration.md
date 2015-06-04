@@ -20,7 +20,7 @@ For certain types it is required to define a whitelist containing possible uniqu
 
 <br>
 > :information_source: <br>
-> Processing many unique dimension values can be taxing for our servers. A few games with a poor implementation can seriously increase our cost and affect stability. It can therefore happen that certain games will be blocked if they submit too many unique dimension values. We have this configuration requirement to guide users into planning their dimension values.
+> Processing many unique dimension values can be taxing for our servers. A few games with a poor implementation can seriously increase our cost and affect stability. Games will be blocked if they submit too many unique dimension values. We have this configuration requirement to guide users into planning what dimension values can be used.
 
 <br>
 ``` java
