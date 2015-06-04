@@ -1,6 +1,12 @@
 Business events are used to track in-game transactions using real money.
 
-Jailbroken devices can pollute this metric and we therefore provide **receipt validation**. Submit the receipt with the event and the GA servers will then validate the transaction. 
+Jailbroken devices can pollute revenue data as they will often fake all purchase requests and thus Business events are sent to GameAnalytics that are not vlaid.
+Therefore we provide **receipt validation** verifying each purchase.
+
+For Android Business events it is needed to send the receipt and the receipt-signature.
+It is also needed to configure the **TODO** app public key in our tool.
+
+When a Business event is submitted the GA servers will use the receipt, signature and app public key to verify. In the tool you will be able to distinguish between valid/invalid business data.
 
 <!--
 >:information_source: <br>
@@ -9,8 +15,8 @@ Jailbroken devices can pollute this metric and we therefore provide **receipt va
 Business event with receipt
 -------------------------
 When an in-app purchase is completed you should call the following method to add a business event.
-``` objective-c
- [GameAnalytics addBusinessEventWithCurrency:@"USD" amount:999 itemType:@"Weapon" itemId:@"SwordOfFire" cartType:@"Menu" receipt:**receipt string**];
+``` java
+// TODO [GameAnalytics addBusinessEventWithCurrency:@"USD" amount:999 itemType:@"Weapon" itemId:@"SwordOfFire" cartType:@"Menu" receipt:**receipt string**];
 ```
 
 <br>
@@ -23,35 +29,20 @@ itemType         | string  | The type / category of the item. | GoldPacks
 itemId           | string  | Specific item bought. | 1000GoldPack
 cartType         | string  | The game location of the purchase. | EndOfLevel
 receipt          | base64 string  | The transaction receipt. Nil allowed. | nil
+signature        | base64 string  | The transaction receipt signature. Nil allowed. | nil
+
 
 <br>
 If the receipt is **nil** (or is an invalid receipt) then the GA servers will register that amount as **not validated**. 
 
 <br>
 In iOS objective-c you can get the receipt string like this (iOS7+).
-```objective-c
+```java
  NSURL *receiptUrl = [[NSBundle mainBundle] appStoreReceiptURL];
  if (![[NSFileManager defaultManager] fileExistsAtPath:[receiptUrl path]]) {
      NSData *receiptData = [NSData dataWithContentsOfURL:receiptUrl];
      NSString *receipt = [receiptData base64EncodedStringWithOptions:0];
  }
-```
-
-For iOS6 you need the transaction object to get the receipt.
-```objective-c
-    NSData *receiptData = [transaction transactionReceipt];
-    NSString *receipt = [receiptData base64Encoding];
-```
-
-Business event with auto fetch receipt (iOS7+)
--------------------------
-Using an alternative method it is possible to let the SDK **retrieve the receipt automatically** when called directly after a successful in-app purchase. The code performed by the SDK is identical (almost) to the objective-c example above for iOS7+.
-
-> :warning:  
-> Using this method on **iOS6.x** devices will cause the business event to be ignored. When supporting iOS6 you should retrieve and specify receipt manually.
-
-``` objective-c
- [GameAnalytics addBusinessEventWithCurrency:@"USD" amount:999 itemType:@"Weapon" itemId:@"SwordOfFire" cartType:@"Menu" autoFetchReceipt: YES];
 ```
 
 <br>
