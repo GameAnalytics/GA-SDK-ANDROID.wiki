@@ -10,7 +10,7 @@ The **configuration phase** happens **before initialization** is called. The ava
 Build is used to specify the current version of your game. Specify it using a string. Recommended to use a 3 digit version like [major].[minor].[patch] 
 ``` objective-c
  // Set build version
- [GameAnalytics configureBuild:@"alpha 0.1.0"];
+ TODO
 ```
 
 <br>
@@ -24,7 +24,7 @@ For certain types it is required to define a whitelist containing possible uniqu
 
 <br>
 ``` java
-example
+TODO
 ```
 <!--
 **Engine Version**
