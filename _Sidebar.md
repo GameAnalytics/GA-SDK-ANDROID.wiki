@@ -2,7 +2,7 @@
 SETUP
 ----------------------------------
 - [Download & Installation](Download & Installation)
-- [Configure Xcode](Configure Xcode)
+- [Configure Android Studio](Configure Android Studio)
 
 INITIALIZE SDK
 ----------------------------------
