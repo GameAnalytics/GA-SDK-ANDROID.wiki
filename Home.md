@@ -1,6 +1,6 @@
-![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) GA-SDK-IOS
+![](http://public.gameanalytics.com/resources/images/sdk_doc/general/ga_logo_github_medium.png) GA-SDK-ANDROID
 ==================================
-Documentation for the GameAnalytics SDK for **IOS native**.
+Documentation for the GameAnalytics SDK for **Android native**.
 
 For more information about the **GameAnalytics** service please read our [support](http://www.gameanalytics.com/docs/) pages.
 
