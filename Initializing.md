@@ -2,7 +2,7 @@ Call this method to initialize using the **game key** and **game secret** for yo
 
 ``` objective-c
 // Initialize
-[GameAnalytics initializeWithGameKey:@"[game key]" gameSecret:@"[secret key]"];
+// TODO [GameAnalytics initializeWithGameKey:@"[game key]" gameSecret:@"[secret key]"];
 ``` 
 
 >:bulb:  
@@ -10,12 +10,12 @@ Call this method to initialize using the **game key** and **game secret** for yo
 > Head over [here](http://go.gameanalytics.com/signup) and register your game at the GameAnalytics website!
 
 <br>
-Below is common example of the code placed in the **AppDelegate** class.
+Below is common example of the code placed in the *[android place you would use]**.
 
-``` objective-c  
+``` java 
+
+ // TODO!!
  #import "GameAnalytics.h"
-
-- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
 
     // ... other code from your project ...
 
