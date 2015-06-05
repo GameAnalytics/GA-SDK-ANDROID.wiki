@@ -1,4 +1,4 @@
-Business events are used to track in-game transactions using real money.
+Business events are used to track (and validate) real-money transactions.
 
 Jailbroken devices can pollute revenue data as they will often fake all purchase requests and thus amounts in Business events sent to GameAnalytics will not reflect correct revenue.
 Therefore we provide **receipt validation** verifying each purchase after it has been submitted.
