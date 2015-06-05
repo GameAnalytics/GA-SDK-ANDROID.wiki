@@ -1,12 +1,15 @@
 Business events are used to track (and validate) real-money transactions.
+<br>
+> :information_source:  
+> Jailbroken devices can pollute revenue data. These devices will often fake all purchase requests and thus amounts in Business events sent to GameAnalytics will not reflect the actual revenue.  
+> Therefore we provide **receipt validation** verifying each purchase on GA servers.
 
-Jailbroken devices can pollute revenue data as they will often fake all purchase requests and thus amounts in Business events sent to GameAnalytics will not reflect correct revenue.
-Therefore we provide **receipt validation** verifying each purchase after it has been submitted.
+<br>
+To make this work on Android this is needed.
+ - add the Android **public key for licensing** in your game setting in the [tool](http://go.gameanalytics.com).
+ - when submitting a Business Event supply the **receipt** and **signature** from the IAP
 
-For Android Business events it is needed to send the receipt and the receipt-signature.
-It is also needed to configure the **TODO** app public key in our tool.
-
-When a Business event is submitted the GA servers will use the receipt, signature and app public key to verify. In the tool you will be able to distinguish between valid/invalid business data.
+When a Business event is submitted the receipt, signature and app public key is used to validate the transaction on the GA servers. The result will be metrics in our tool distinguishing between valid/invalid business data.
 
 <!--
 >:information_source: <br>
