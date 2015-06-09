@@ -41,7 +41,8 @@ value         | float      | A float event tied to the eventId. Will result in s
 
 <br>
 > :information_source:  
-> For more information on the design event go here.
+> Please read our event guide [here](http://www.gameanalytics.com/docs/ga-data/).<br>
+> You will get the most benefit of GameAnalytics when understanding **what** and **how** to track.
 
 <br><br>
 [**NEXT &nbsp;→**](Using Custom Dimensions)
