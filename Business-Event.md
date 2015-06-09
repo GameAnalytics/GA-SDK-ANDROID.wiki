@@ -9,11 +9,11 @@ Business events are used to track (and validate) real-money transactions.
 <br>
 To make this work on Android you need the following.
  - Add the Android **public key for licensing** in your game setting in the [tool](http://go.gameanalytics.com).
- - When submitting a Business Event supply the **receipt** (INAPP_PURCHASE_DATA) and **signature** (INAPP_DATA_SIGNATURE) from the IAP process
+ - When submitting a Business Event supply the **receipt** (INAPP_PURCHASE_DATA) and **signature** (INAPP_DATA_SIGNATURE) from the IAP procedure.
+
+When a Business event is submitted the **receipt**, **signature** and **public license key** is used to validate the transaction on the GA servers. Revenue metrics will then be distinguished in valid/invalid metrics.
 
 Read more about these fields at the Google documentation [here](http://developer.android.com/google/play/billing/billing_reference.html).
-
-When a Business event is submitted the receipt, signature and app public key is used to validate the transaction on the GA servers. The result will be metrics in our tool distinguishing between valid/invalid business data.
 
 <!--
 >:information_source: <br>
@@ -21,7 +21,7 @@ When a Business event is submitted the receipt, signature and app public key is 
 -->
 Business event with receipt
 -------------------------
-When an in-app purchase is completed you should call the following method to add a business event.
+Call the following method to add a business event when an in-app purchase is completed.
 ``` java
 // TODO [GameAnalytics addBusinessEventWithCurrency:@"USD" amount:999 itemType:@"Weapon" itemId:@"SwordOfFire" cartType:@"Menu" receipt:**receipt string**];
 ```
