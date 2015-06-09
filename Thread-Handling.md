@@ -1,13 +1,11 @@
-For the iOS platform almost every piece of the SDK code is run using a dedicated low-priority serial thread queue to avoid UI lag or sudden performance spikes.
-```objective-c
- dispatch_queue_create("gameAnalyticsQueue", DISPATCH_QUEUE_SERIAL);
-```
+For the Android platform  a C++ library is used containing logic for submitting events and queing. Almost every piece of this code is run using a dedicated low-priority serial thread queue to avoid UI lag or sudden performance spikes.
 
-The queue will execute each task sequentially. If the SDK add several tasks to the queue then each will have to wait until it's turn. A task could be adding an event or submitting queued events.
+The queue will execute each task sequentially. If the SDK add several tasks to the queue then each will be executed in turn. A task could be adding an event or submitting all queued events.
 
 Consider this example with 3 calls.
 
-``` objective-c
+``` java
+TODO
 // Configure build version
 [GameAnalytics configureBuild:@"0.1.0"];
 // Initialize
@@ -16,7 +14,7 @@ Consider this example with 3 calls.
 [GameAnalytics addDesignEventWithEventId:@"Some:Event"];
 ``` 
 
-The configureBuild is required to be called **before initialize** is completely finished. The design event call is required **after initialize** is finished. The queue will make sure each task is finished before preceding to the next one.
+The configureBuild is required to be called **before initialize** is completely finished. The design event call is required **after initialize** is finished. The queuing will make sure that each task is completely finished before proceeding to the next one.
 
 
 <br><br>
