@@ -7,7 +7,7 @@ Consider this example with 3 calls.
 ``` java
 TODO
 // Configure build version
-[GameAnalytics configureBuild:@"0.1.0"];
+[GameAnalytics configureBuild:@"alpha 0.1.0"];
 // Initialize
 [GameAnalytics initializeWithGameKey:@"12341234123412341234123412341234" gameSecret:@"1234123412341234123412341234123412341234"];
 // Add Design event
