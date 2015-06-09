@@ -1,4 +1,4 @@
-Every game is special. Therefore some needed events might not be covered by our [other event types](About Events). The design event is available for you to add your own eventid hierarchy. 
+Every game is special. Therefore some needed events might not be covered by our [other event types](About Events). The **design event** is available for you to add your own eventid hierarchy. 
 
 >:information_source:<br>
 > Please note that custom dimensions and progression filters will not work on design and error events.
