@@ -5,9 +5,11 @@ Business events are used to track (and validate) real-money transactions.
 > GameAnalytics provide the option of **receipt validation** for each purchase sent to GA servers. This will ensure that revenue metrics reflect the actual spending in your game.
 
 <br>
-To make this work on Android this is needed.
- - add the Android **public key for licensing** in your game setting in the [tool](http://go.gameanalytics.com).
- - when submitting a Business Event supply the **receipt** and **signature** from the IAP
+To make this work on Android you need the following.
+ - Add the Android **public key for licensing** in your game setting in the [tool](http://go.gameanalytics.com).
+ - When submitting a Business Event supply the **receipt** (INAPP_PURCHASE_DATA) and **signature** (INAPP_DATA_SIGNATURE) from the IAP process
+
+Read more about these fields at the Google documentation [here](http://developer.android.com/google/play/billing/billing_reference.html).
 
 When a Business event is submitted the receipt, signature and app public key is used to validate the transaction on the GA servers. The result will be metrics in our tool distinguishing between valid/invalid business data.
 
@@ -36,17 +38,7 @@ signature        | base64 string  | The transaction receipt signature. Nil allow
 
 
 <br>
-If the receipt is **nil** (or is an invalid receipt) then the GA servers will register that amount as **not validated**. 
-
-<br>
-In iOS objective-c you can get the receipt string like this (iOS7+).
-```java
- NSURL *receiptUrl = [[NSBundle mainBundle] appStoreReceiptURL];
- if (![[NSFileManager defaultManager] fileExistsAtPath:[receiptUrl path]]) {
-     NSData *receiptData = [NSData dataWithContentsOfURL:receiptUrl];
-     NSString *receipt = [receiptData base64EncodedStringWithOptions:0];
- }
-```
+If the receipt/signature is **nil** (or is an invalid receipt) then it will be submitted to the GA server but will register as **not validated**. 
 
 <br>
 > :information_source:  
