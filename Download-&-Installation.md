@@ -14,6 +14,8 @@ Install **Google Play Services** from the Android SDK manager and make sure to a
     //... (other dependencies)
 }
 ```
+
+**AndroidManifest.xml**
 ```xml
 <application
     android:allowBackup="true"
@@ -21,18 +23,12 @@ Install **Google Play Services** from the Android SDK manager and make sure to a
     android:label="@string/app_name"
     android:theme="@style/AppTheme" >
 
-        <!-- Do not forget to include the GPS metadata line! -->
+        <!-- Other application stuff -->
+
         <meta-data android:name="com.google.android.gms.version" android:value="@integer/google_play_services_version" />
 
-        <activity
-            android:name=".MainActivity"
-            android:label="@string/app_name" >
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
-        </activity>
-    </application>
+        <!-- Other application stuff -->
+</application>
 ```
 
 Unzip the files and add to your Android Studio project.
