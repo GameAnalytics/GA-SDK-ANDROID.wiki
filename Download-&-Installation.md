@@ -4,13 +4,16 @@ To download the SDK use this link or use the **Download ZIP** button from the re
 
 Unzip the files and add to your Android Studio project in the relative paths specified below.
 - **app/src/main/jniLibs/armeabi/libGameAnalytics.so**  
-  INFO.
+  JNI library for armeabi architecture.
 
 - **app/src/main/jniLibs/armeabi-v7a/libGameAnalytics.so**  
-  INFO.
+  JNI library for armeabi-v7a architecture.
 
 - **app/src/main/jniLibs/x86/libGameAnalytics.so**  
-  INFO.
+  JNI library for x86 architecture.
+
+- **app/libs/gameanalytics.jar**  
+  Java interface to JNI library.
 
 <br>
 Select to 'copy the files' into your project.
