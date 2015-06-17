@@ -2,6 +2,8 @@ To download the SDK use this link or use the **Download ZIP** button from the re
 
 [![](http://public.gameanalytics.com/resources/images/sdk_doc/general/btn_download.png)](https://github.com/GameAnalytics/GA-SDK-ANDROID/archive/master.zip)
 
+Install **Google Play Services** from the Android SDK manager and make sure to add its dependencies to the app module's **build.gradle** and the app's **Manifest.xml**.
+
 Unzip the files and add to your Android Studio project.
 - **TODO.h**  
   INFO.
