@@ -4,6 +4,13 @@ To download the SDK use this link or use the **Download ZIP** button from the re
 
 Install **Google Play Services** from the Android SDK manager and make sure to add its dependencies to the app module's **build.gradle** and the app's **Manifest.xml**.
 
+``` json
+ dependencies {
+    ... (other dependencies)
+    compile 'com.google.android.gms:play-services:7.5.0'
+}
+```
+
 Unzip the files and add to your Android Studio project.
 - **TODO.h**  
   INFO.
