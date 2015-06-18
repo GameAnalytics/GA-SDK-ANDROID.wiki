@@ -4,8 +4,8 @@ When a player is starting a progression attempt a **start** event should be adde
 When the player then finishes the attempt a **fail** or **complete** event should be added along with a score if needed.
 
 Add a progression **start** event.
-``` objective-c
- [GameAnalytics addProgressionEventWithProgressionStatus:GAProgressionStatusStart progression01:@"world01" progression02:@"stage01" progression03:@"level01"];
+``` java
+GameAnalytics.addProgressionEventWithProgressionStatus(GAProgressionStatus.GAProgressionStatusStart, "world01", "stage01", "level01");
 ```
 
 It is not required to use all 3 if your game does not have them.<br>
@@ -17,7 +17,7 @@ It is not required to use all 3 if your game does not have them.<br>
 
 Field         | Type     | Description | Example
 :------------ | :------- | :------------- | :-----------
-progressionStatus    | enum     | Status of added progression | GAProgressionStatusStart GAProgressionStatusFail GAProgressionStatusComplete
+progressionStatus    | enum     | Status of added progression | GAProgressionStatus.GAProgressionStatusStart GAProgressionStatus.GAProgressionStatusFail GAProgressionStatus.GAProgressionStatusComplete
 progression01        | string   | Required progression location. | World01 
 progression02        | string   | Not required. Use if needed. | Stage01
 progression03        | string   | Not required. Use if needed. | Level01
