@@ -44,14 +44,14 @@ public class MainActivity extends Activity
         GameAnalytics.configureAvailableResourceCurrencies(currencies);
 
         StringVector itemTypes = new StringVector();
-	itemTypes.add("boost");
-	itemTypes.add("lives");
+        itemTypes.add("boost");
+        itemTypes.add("lives");
         GameAnalytics.configureAvailableResourceItemTypes(itemTypes);
 
         // Configure available custom dimensions
         StringVector customDimension01 = new StringVector();
         customDimension01.add("ninja");
-	customDimension01.add("samurai");
+        customDimension01.add("samurai");
         GameAnalytics.configureAvailableCustomDimensions01(customDimension01);
 
         StringVector customDimension02 = new StringVector();
@@ -61,7 +61,7 @@ public class MainActivity extends Activity
 
         StringVector customDimension03 = new StringVector();
         customDimension03.add("horde");
-	customDimension03.add("alliance");
+        customDimension03.add("alliance");
         GameAnalytics.configureAvailableCustomDimensions03(customDimension03);
 
         // Configure build version
