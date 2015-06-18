@@ -13,32 +13,12 @@ GameAnalytics.initializeWithGameKey("[game key]", "[secret key]");
 Below is common example of the code placed in the *[android place you would use]**.
 
 ``` java 
+package your.package.here;
 
- // TODO!!
- #import "GameAnalytics.h"
+import com.gameanalytics.sdk.*;
 
-    // ... other code from your project ...
-
-    // Enable implementation log (disable in production)
-    [GameAnalytics setEnabledInfoLog:YES];
-    [GameAnalytics setEnabledVerboseLog:NO];
-
-    // Set build version
-    [GameAnalytics configureBuild:@"0.1.0"];
-
-    // Set available virtual currencies and item types
-    [GameAnalytics configureAvailableResourceCurrencies:@[@"gems", @"gold"]];
-    [GameAnalytics configureAvailableResourceItemTypes:@[@"boost", @"lives"]];
-
-    // Set available custom dimensions
-    [GameAnalytics configureAvailableCustomDimensions01:@[@"ninja", @"samurai"]];
-    [GameAnalytics configureAvailableCustomDimensions02:@[@"whale", @"dolphin"]];
-    [GameAnalytics configureAvailableCustomDimensions03:@[@"horde", @"alliance"]];
-
-    // Initialize
-    [GameAnalytics initializeWithGameKey:@"[game key]" gameSecret:@"[secret key]"];
-    
-    return YES;
+public class MainActivity extends Activity
+{
 }
 ```
 
