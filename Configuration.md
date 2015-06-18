@@ -10,7 +10,7 @@ The **configuration phase** happens **before initialization** is called. The ava
 Build is used to specify the current version of your game. Specify it using a string. Recommended to use a 3 digit version like [major].[minor].[patch] 
 ``` java
  // Set build version
- GameAnalytics.configureEngineVersion("android 1.0.0");
+ GameAnalytics.configureBuild("android 1.0.0");
 ```
 
 <br>
@@ -24,16 +24,32 @@ For certain types it is required to define a whitelist containing possible uniqu
 
 <br>
 ``` java
-TODO
-```
-<!--
-**Engine Version**
+// Configure available virtual currencies and item types
+StringVector currencies = new StringVector();
+currencies.add("gems"); 
+currencies.add("gold");
+GameAnalytics.configureAvailableResourceCurrencies(currencies);
 
-If you use an engine framework (like [Cocos2d](http://cocos2d.org/)) then it is possible to specify this here.
-``` java
- // Set engine version
- [GameAnalytics configureEngineVersion:@"cocos2d 2.2.6"];
+StringVector itemTypes = new StringVector();
+itemTypes.add("boost"); 
+itemTypes.add("lives");
+GameAnalytics.configureAvailableResourceItemTypes(itemTypes);
+
+// Configure available custom dimensions
+StringVector customDimension01 = new StringVector();
+customDimension01.add("ninja");
+customDimension01.add("samurai");
+GameAnalytics.configureAvailableCustomDimensions01(customDimension01);
+
+StringVector customDimension02 = new StringVector();
+customDimension02.add("whale");
+customDimension02.add("dolphin");
+GameAnalytics.configureAvailableCustomDimensions02(customDimension02);
+
+StringVector customDimension03 = new StringVector();
+customDimension03.add("horde");
+customDimension03.add("alliance");
+GameAnalytics.configureAvailableCustomDimensions03(customDimension03);
 ```
--->
 <br><br>
 [**NEXT &nbsp;→**](Initializing)
