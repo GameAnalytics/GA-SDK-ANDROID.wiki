@@ -40,7 +40,7 @@ signature        | base64 string  | The transaction receipt signature. Null allo
 
 
 <br>
-If the receipt/signature is **nil** (or is an invalid receipt) then it will be submitted to the GA server but will register as **not validated**. 
+If the receipt/signature is **null** (or is an invalid receipt) then it will be submitted to the GA server but will register as **not validated**. 
 
 <br>
 > :information_source:  
