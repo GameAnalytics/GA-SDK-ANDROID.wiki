@@ -21,12 +21,12 @@ import com.gameanalytics.sdk.StringVector;
 
 public class MainActivity extends Activity
 {
-    // ... other code
+    // ... other code from your project ...
 
     @Override
     protected void onCreate(Bundle savedInstanceState)
     {
-        // ... other code
+        // ... other code from your project ...
 
         GAPlatform.initializeWithContext(this.getApplicationContext());
 
@@ -70,10 +70,10 @@ public class MainActivity extends Activity
         // Initialize
         GameAnalytics.initializeWithGameKey("[game key]", "[secret key]");
 
-        // ... other code
+        // ... other code from your project ...
     }
 
-    // ... other code
+    // ... other code from your project ...
 }
 ```
 
