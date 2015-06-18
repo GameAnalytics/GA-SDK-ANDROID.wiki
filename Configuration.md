@@ -8,9 +8,9 @@ The **configuration phase** happens **before initialization** is called. The ava
 **Build**
 
 Build is used to specify the current version of your game. Specify it using a string. Recommended to use a 3 digit version like [major].[minor].[patch] 
-``` objective-c
+``` java
  // Set build version
- TODO
+ GameAnalytics.configureEngineVersion("android 1.0.0");
 ```
 
 <br>
