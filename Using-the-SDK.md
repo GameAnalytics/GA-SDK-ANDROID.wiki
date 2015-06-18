@@ -19,7 +19,12 @@ Once step 1 & 2 is done you can add events at different parts of the game code w
 <br>
 Remember to import the GameAnalytics package whenever you need to call the SDK.
 ``` java
-import com.gameanalytics.sdk.GameAnalytics;
+import com.gameanalytics.sdk.*;
+```
+
+Before calling the **configuration** and **initialization** you need to call this inside your Activity class:
+``` java
+GAPlatform.initializeWithContext(this.getApplicationContext());
 ```
 
 <br><br>
