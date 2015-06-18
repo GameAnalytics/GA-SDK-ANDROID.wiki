@@ -5,25 +5,25 @@ Resource events are used to register the flow of your in-game economy (virtual c
 
 
 **source** (add) Gem currency from an in-app purchase.
-``` objective-c
- [GameAnalytics addResourceEventWithFlowType:GAResourceFlowTypeSource currency:@"Gems" amount:@400 itemType:@"IAP" itemId:@"Coins400"];
+``` java
+GameAnalytics.addResourceEventWithFlowType(GAResourceFlowType.GAResourceFlowTypeSource, "Gems", 400, "IAP", "Coins400");
 ````
 
 **sink** (subtract) Gem currency to buy an item.
-``` objective-c
- [GameAnalytics addResourceEventWithFlowType:GAResourceFlowTypeSink currency:@"Gems" amount:@400 itemType:@"Weapons" itemId:@"SwordOfFire"];
+``` java
+GameAnalytics.addResourceEventWithFlowType(GAResourceFlowType.GAResourceFlowTypeSink, "Gems", 400, "Weapons", "SwordOfFire");
 ````
 
 **sink** (subtract) Gem currency to **source** (buy) some amount of another virtual currency (BeamBooster).
-``` objective-c
- [GameAnalytics addResourceEventWithFlowType:GAResourceFlowTypeSink currency:@"Gems" amount:@100 itemType:@"Boosters" itemId:@"BeamBooster5Pack"];
+``` java
+GameAnalytics.addResourceEventWithFlowType(GAResourceFlowType.GAResourceFlowTypeSink, "Gems", 100, "Boosters", "BeamBooster5Pack");
 
- [GameAnalytics addResourceEventWithFlowType:GAResourceFlowTypeSource currency:@"BeamBooster" amount:@5 itemType:@"Gems" itemId:@"BeamBooster5Pack"];
+GameAnalytics.addResourceEventWithFlowType(GAResourceFlowType.GAResourceFlowTypeSource, "BeamBooster", 5, "Gems", "BeamBooster5Pack");
 ````
 
 **sink** (subtract) 3 BeamBooster currency that were used during a level.
-``` objective-c
- [GameAnalytics addResourceEventWithFlowType:GAResourceFlowTypeSink currency:@"BeamBooster" amount:@3 itemType:@"Gameplay" itemId:@"BeamBooster5Pack"];
+``` java
+GameAnalytics.addResourceEventWithFlowType(GAResourceFlowType.GAResourceFlowTypeSink, "BeamBooster", 3, "Gameplay", "BeamBooster5Pack");
 ```
 
 <br>
