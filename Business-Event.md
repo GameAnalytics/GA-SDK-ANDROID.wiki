@@ -23,7 +23,7 @@ Business event with receipt
 -------------------------
 Call the following method to add a business event when an in-app purchase is completed.
 ``` java
-// TODO [GameAnalytics addBusinessEventWithCurrency:@"USD" amount:999 itemType:@"Weapon" itemId:@"SwordOfFire" cartType:@"Menu" receipt:**receipt string**];
+GameAnalytics.addBusinessEventWithCurrency("USD", 1000, "item", "id", "cart", "[receipt]", "[signature]");
 ```
 
 <br>
@@ -35,8 +35,8 @@ amount           | integer | Amount in **cents**. | 99 is 0.99$
 itemType         | string  | The type / category of the item. | GoldPacks
 itemId           | string  | Specific item bought. | 1000GoldPack
 cartType         | string  | The game location of the purchase. | EndOfLevel
-receipt          | base64 string  | The transaction receipt. Nil allowed. | nil
-signature        | base64 string  | The transaction receipt signature. Nil allowed. | nil
+receipt          | base64 string  | The transaction receipt. Null allowed. | null
+signature        | base64 string  | The transaction receipt signature. Null allowed. | null
 
 
 <br>
