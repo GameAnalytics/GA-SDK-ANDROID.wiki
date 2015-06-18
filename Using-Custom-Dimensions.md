@@ -10,10 +10,10 @@ During the game it is possible to set the **active** value for each custom dimen
 * Progression
 
 Setting each custom dimension.
-``` objective-s
- [GameAnalytics setCustomDimension01:@"ninja"];
- [GameAnalytics setCustomDimension02:@"dolphin"];
- [GameAnalytics setCustomDimension03:@"horde"];
+``` java
+GameAnalytics.setCustomDimension01("ninja");
+GameAnalytics.setCustomDimension02("dolphin");
+GameAnalytics.setCustomDimension03("horde");
 ```
 
 Field            | Type    | Description | Example
