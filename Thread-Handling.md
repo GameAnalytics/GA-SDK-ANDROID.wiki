@@ -7,11 +7,11 @@ Consider this example with 3 calls.
 ``` java
 TODO
 // Configure build version
-[GameAnalytics configureBuild:@"alpha 0.1.0"];
+GameAnalytics.configureBuild("alpha 0.1.0");
 // Initialize
-[GameAnalytics initializeWithGameKey:@"12341234123412341234123412341234" gameSecret:@"1234123412341234123412341234123412341234"];
+GameAnalytics.initializeWithGameKey("12341234123412341234123412341234", "1234123412341234123412341234123412341234");
 // Add Design event
-[GameAnalytics addDesignEventWithEventId:@"Some:Event"];
+GameAnalytics.addDesignEventWithEventId("Some:Event");
 ``` 
 
 The configureBuild is required to be called **before initialize** is completely finished. The design event call is required **after initialize** is finished. The queuing will make sure that each task is completely finished before proceeding to the next one.
