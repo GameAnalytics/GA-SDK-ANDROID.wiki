@@ -10,18 +10,18 @@ During the game it is possible to set information about your users that will the
 
 <br>
 Set gender.
-``` objective-c
- [GameAnalytics setGender:@"female"];
+``` java
+GameAnalytics.setGender("female");
 ```
 
 Set birthyear.
-``` objective-c
- [GameAnalytics setBirthYear:1980];
+``` java
+GameAnalytics.setBirthYear(1980);
 ```
 
 Set Facebook ID.
-``` objective-c
- [GameAnalytics setFacebookId:@"123456789012345"];
+``` java
+GameAnalytics.setFacebookId("123456789012345");
 ```
 
 <br>
