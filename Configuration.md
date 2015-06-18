@@ -30,7 +30,7 @@ TODO
 **Engine Version**
 
 If you use an engine framework (like [Cocos2d](http://cocos2d.org/)) then it is possible to specify this here.
-``` objective-c
+``` java
  // Set engine version
  [GameAnalytics configureEngineVersion:@"cocos2d 2.2.6"];
 ```
