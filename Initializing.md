@@ -56,7 +56,7 @@ public class MainActivity extends Activity
 
         StringVector customDimension02 = new StringVector();
         customDimension02.add("whale");
-	customDimension02.add("dolphin");
+        customDimension02.add("dolphin");
         GameAnalytics.configureAvailableCustomDimensions02(customDimension02);
 
         StringVector customDimension03 = new StringVector();
