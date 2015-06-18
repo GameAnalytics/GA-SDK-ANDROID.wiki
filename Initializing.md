@@ -15,10 +15,65 @@ Below is common example of the code placed in the *[android place you would use]
 ``` java 
 package your.package.here;
 
-import com.gameanalytics.sdk.*;
+import com.gameanalytics.sdk.GameAnalytics;
+import com.gameanalytics.sdk.GAPlatform;
+import com.gameanalytics.sdk.StringVector;
 
 public class MainActivity extends Activity
 {
+    // ... other code
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState)
+    {
+        // ... other code
+
+        GAPlatform.initializeWithContext(this.getApplicationContext());
+
+        // Configure engine version
+        GameAnalytics.configureEngineVersion("android 1.0.0");
+
+        // Enable log
+        GameAnalytics.setEnabledInfoLog(true);
+        GameAnalytics.setEnabledVerboseLog(true);
+
+        // Configure available virtual currencies and item types
+        StringVector currencies = new StringVector();
+        currencies.add("gems");
+        currencies.add("gold");
+        GameAnalytics.configureAvailableResourceCurrencies(currencies);
+
+        StringVector itemTypes = new StringVector();
+	itemTypes.add("boost");
+	itemTypes.add("lives");
+        GameAnalytics.configureAvailableResourceItemTypes(itemTypes);
+
+        // Configure available custom dimensions
+        StringVector customDimension01 = new StringVector();
+        customDimension01.add("ninja");
+	customDimension01.add("samurai");
+        GameAnalytics.configureAvailableCustomDimensions01(customDimension01);
+
+        StringVector customDimension02 = new StringVector();
+        customDimension02.add("whale");
+	customDimension02.add("dolphin");
+        GameAnalytics.configureAvailableCustomDimensions02(customDimension02);
+
+        StringVector customDimension03 = new StringVector();
+        customDimension03.add("horde");
+	customDimension03.add("alliance");
+        GameAnalytics.configureAvailableCustomDimensions03(customDimension03);
+
+        // Configure build version
+        GameAnalytics.configureBuild("0.1.0");
+
+        // Initialize
+        GameAnalytics.initializeWithGameKey("[game key]", "[secret key]");
+
+        // ... other code
+    }
+
+    // ... other code
 }
 ```
 
