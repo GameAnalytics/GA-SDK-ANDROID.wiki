@@ -1,8 +1,8 @@
 Call this method to initialize using the **game key** and **game secret** for your game. 
 
-``` objective-c
+``` java
 // Initialize
-// TODO [GameAnalytics initializeWithGameKey:@"[game key]" gameSecret:@"[secret key]"];
+GameAnalytics.initializeWithGameKey("[game key]", "[secret key]");
 ``` 
 
 >:bulb:  
