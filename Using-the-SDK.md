@@ -17,9 +17,9 @@ static
 Once step 1 & 2 is done you can add events at different parts of the game code where some relevant action is happening.
 
 <br>
-Remember to import header BLA BLA.
-``` objective-c
- #import "GameAnalytics.h"
+Remember to import the GameAnalytics package whenever you need to call the SDK.
+``` c#
+package com.gameanalytics.sdk;
 ```
 
 <br><br>
