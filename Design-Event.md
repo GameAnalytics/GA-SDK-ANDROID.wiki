@@ -5,15 +5,15 @@ Every game is special. Therefore some needed events might not be covered by our 
 
 <br>
 To add a design event call the following method.
-``` objective-c
- [GameAnalytics addDesignEventWithEventId:@"Kill:Sword:Robot"];
+``` java
+GameAnalytics.addDesignEventWithEventId("Kill:Sword:Robot");
 ```
 
 It is also possible to add a float value to the event.  
 This will (in addition to **count**) make the **mean** and **sum** aggregation available in the tool.
 
-``` objective-c
- [GameAnalytics addDesignEventWithEventId:@"BossFights:FireLord:KillTimeUsed" value:@234];
+``` java
+GameAnalytics.addDesignEventWithEventId("BossFights:FireLord:KillTimeUsed", 234);
 ```
 
 <br>
