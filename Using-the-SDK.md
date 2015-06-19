@@ -22,6 +22,7 @@ Remember to import the GameAnalytics package whenever you need to call the SDK.
 import com.gameanalytics.sdk.*;
 ```
 
+<br>
 Before calling the **configuration** and **initialization** you need to call this inside your Activity class:
 ``` java
 GAPlatform.initializeWithContext(this.getApplicationContext());
