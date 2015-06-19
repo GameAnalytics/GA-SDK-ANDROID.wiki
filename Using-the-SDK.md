@@ -4,7 +4,7 @@ Now we should be ready for adding code to activate the SDK!
 2. initialization
 3. adding events or changing dimensions
 
-The **configuration** and **initialization** steps should be called inside the **onCreate** method of the Activity (e.g. MainActivity.java) class which is created first in the app. Also need to add the following piece of code somewhere inside the Activity class:
+The **configuration** and **initialization** steps should be called inside the **onCreate** method of the Activity (e.g. MainActivity.java) class which is created first in the app. Also need to add the following piece of code somewhere inside the Activity class in the **onCreate** method:
 
 ``` java
 static
