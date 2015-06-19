@@ -15,8 +15,5 @@ Unzip the files and add them your Android Studio project in the relative paths s
 - **app/libs/gameanalytics.jar**  
   Java interface to JNI library.
 
-<br>
-Select to 'copy the files' into your project.
-
 <br><br>
 [**NEXT &nbsp;→**](Configure Android Studio)
