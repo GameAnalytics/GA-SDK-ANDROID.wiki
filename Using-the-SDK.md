@@ -4,14 +4,7 @@ Now we should be ready for adding code to activate the SDK!
 2. initialization
 3. adding events or changing dimensions
 
-The **configuration** and **initialization** steps should be called inside the **onCreate** method of the Activity (e.g. MainActivity.java) class which is created first in the app. Also need to add the following piece of code somewhere inside the Activity class:
-
-``` java
-static
-{
-    System.loadLibrary("GameAnalytics");
-}
-```
+The **configuration** and **initialization** steps should be called inside the **onCreate** method of the Activity (e.g. MainActivity.java) class which is created first in the app. 
 
 <br>
 Once step 1 & 2 is done you can add events at different parts of the game code where some relevant action is happening.
