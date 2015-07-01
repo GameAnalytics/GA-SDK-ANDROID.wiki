@@ -1,4 +1,4 @@
-To use the SDK in Android Studio it is required to install **Google Play Services** from the Android SDK manager (it is listed under the 'Extra' folder) and make sure to add its dependencies to the app module's **build.gradle** and the app's **AndroidManifest.xml**. Also make sure **compileSdkVersion** is set to 22 in the app module's **build.gradle**.
+To use the SDK in Android Studio it is required to install **Google Play Services** from the Android SDK manager (it is listed under the 'Extra' folder) and make sure to add its dependencies to the app module's **build.gradle** and the app's **AndroidManifest.xml**. Also make sure **compileSdkVersion** is set to 22 in the app module's **build.gradle**. Also remember to add permissions as seen in the code sample for **AndroidManifest.xml** (billing is only needed if IAP is used).
 
 **build.gradle**
 ```yaml
@@ -18,6 +18,15 @@ dependencies {
 
 **AndroidManifest.xml**
 ```xml
+
+<!-- Rest of AndroidManifest.xml -->
+
+<uses-permission android:name="android.permission.INTERNET" />
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+<uses-permission android:name="android.permission.READ_PHONE_STATE" />
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
+<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
 <application
     android:allowBackup="true"
     android:icon="@mipmap/ic_launcher"
@@ -30,6 +39,8 @@ dependencies {
 
         <!-- Other application stuff -->
 </application>
+
+<!-- Rest of AndroidManifest.xml -->
 ```
 
 <!-- ![](http://public.gameanalytics.com/resources/images/sdk_doc/native_ios/xcode_libs.png?nocache=1) -->
