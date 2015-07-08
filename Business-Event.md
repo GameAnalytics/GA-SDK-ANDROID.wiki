@@ -23,7 +23,7 @@ Read more about retrieving these needed fields at the Google documentation [here
 <br>
 Add a business event when an in-app purchase is completed.
 ``` java
-GameAnalytics.addBusinessEventWithCurrency("USD", 1000, "item", "id", "cart", "[receipt]", "[signature]");
+GameAnalytics.addBusinessEventWithCurrency("USD", 1000, "item", "id", "cart", "[receipt]", "google_play", "[signature]");
 ```
 
 <br>
@@ -36,6 +36,7 @@ itemType         | string  | The type / category of the item. | GoldPacks
 itemId           | string  | Specific item bought. | 1000GoldPack
 cartType         | string  | The game location of the purchase. | EndOfLevel
 receipt          | base64 string  | The transaction receipt. Null allowed. | null
+store            | string  | App store used. Can only be google_play at the moment. | google_play
 signature        | base64 string  | The transaction receipt signature. Null allowed. | null
 
 
