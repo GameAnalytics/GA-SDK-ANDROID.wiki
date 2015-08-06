@@ -44,7 +44,7 @@ signature        | base64 string  | The transaction receipt signature. Null allo
 If the receipt/signature is **null** (or is an invalid receipt) then it will be submitted to the GA server but will register as **not validated**. 
 
 <br>
-Example: Correct receipt information for business events
+Example: Correct receipt information
 -------------------------
 It is possible to use code frameworks that handle IAP flow and of course every is done a bit differently This code example uses the sample code included in Android SDK (found under **android_sdk_folder/extras/google/play_billing/samples/TrivialDrive/src/com/example/android/trivialdrivesample/util** assumes you have downloaded Google Play Billing). First of all the SkuDetails class has been modified slightly in this exampåle to expose all information needed:
 
@@ -94,8 +94,12 @@ public class SkuDetails {
 
 public void onIabPurchaseFinished(IabResult result, Purchase purchase)
 {
+    // Code before business event...
+
     SkuDetails skuDetails = currentInventory.getSkuDetails(purchase.getSku());
     GameAnalytics.addBusinessEventWithCurrency(skuDetails.getCurrencyCode(), skuDetails.getPriceInCents(), "<item_type>", purchase.getSku(), "<cart_type>", purchase.getOriginalJson(), "google_play", purchase.getSignature());
+
+    // Code after business event...
 }
 
 // Current inventory is set after querying inventory
@@ -107,15 +111,16 @@ public void onQueryInventoryFinished(IabResult result, Inventory inventory)
     }
     else
     {
+        // Other code...
         currentInventory = inventory;
     }
 }
 ```
 
 <br>
-The above example assumes you have setup onIabPurchaseFinished and onQueryInventoryFinished to called on the correct events.
+The above example assumes you have setup **onIabPurchaseFinished** and **onQueryInventoryFinished** to called on the correct events.
 
-**Price (cents) and the currency ISO 4217 format**
+**Price (cents) and the currency ISO 4217 format**<br>
 The amount is an integer with the price cent value. Basically this means multiplying the retrieved price with 100. Also the currency has to conform to the ISO 4217 format. Make sure the price is in cents and that the currency strings are returned as required.
 
 <br>
