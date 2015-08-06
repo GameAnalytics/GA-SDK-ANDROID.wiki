@@ -28,7 +28,7 @@ public class MainActivity extends Activity
     {
         // ... other code from your project ...
 
-        GAPlatform.initializeWithContext(this.getApplicationContext());
+        GAPlatform.initializeWithActivity(this);
 
         // Configure engine version
         GameAnalytics.configureEngineVersion("android 1.0.0");
