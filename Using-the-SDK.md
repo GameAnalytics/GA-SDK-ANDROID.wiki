@@ -21,5 +21,41 @@ Before calling the **configuration** and **initialization** you need to call thi
 GAPlatform.initializeWithActivity(this);
 ```
 
+<br>
+> :warning:
+> If your game/application supports devices with API level lower than 14 you need to add this code to your application inside your Activity class, as registering callbacks for pausing, resuming and stopping the application cannot be done autamically then and will affect the precision of the session lengths:
+
+``` java
+@Override
+protected void onResume()
+{
+	super.onResume();
+	// Only needed if your API level is below 14.
+	if (Build.VERSION.SDK_INT < Build.VERSION_CODES.ICE_CREAM_SANDWICH) {
+		GAPlatform.onActivityResumed(this);
+	}
+}
+
+@Override
+protected void onPause()
+{
+	super.onPause();
+	// Only needed if your API level is below 14.
+	if (Build.VERSION.SDK_INT < Build.VERSION_CODES.ICE_CREAM_SANDWICH) {
+		GAPlatform.onActivityPaused(this);
+	}
+}
+
+@Override
+protected void onStop()
+{
+	super.onStop();
+	// Only needed if your API level is below 14.
+	if (Build.VERSION.SDK_INT < Build.VERSION_CODES.ICE_CREAM_SANDWICH) {
+		GAPlatform.onActivityStopped(this);
+	}
+}
+```
+
 <br><br>
 [**NEXT &nbsp;→**](Configuration)
