@@ -18,7 +18,7 @@ import com.gameanalytics.sdk.*;
 <br>
 Before calling the **configuration** and **initialization** you need to call this inside your Activity class in the **onCreate** method:
 ``` java
-GAPlatform.initializeWithContext(this.getApplicationContext());
+GAPlatform.initializeWithActivity(this);
 ```
 
 <br><br>
