@@ -46,7 +46,7 @@ If the receipt/signature is **null** (or is an invalid receipt) then it will be 
 <br>
 Example: Correct receipt information for business events
 -------------------------
-It is possible to use code frameworks that handle IAP flow and of course every is done a bit differently This code example uses the sample code included in Android SDK (found under <android_sdk_folder>/extras/google/play_billing/samples/TrivialDrive/src/com/example/android/trivialdrivesample/util assumes you have downloaded Google Play Billing). First of all the SkuDetails class has been modified slightly in this exampåle to expose all information needed:
+It is possible to use code frameworks that handle IAP flow and of course every is done a bit differently This code example uses the sample code included in Android SDK (found under **android_sdk_folder/extras/google/play_billing/samples/TrivialDrive/src/com/example/android/trivialdrivesample/util** assumes you have downloaded Google Play Billing). First of all the SkuDetails class has been modified slightly in this exampåle to expose all information needed:
 
 <br>
 ``` java
