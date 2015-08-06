@@ -121,7 +121,7 @@ public void onQueryInventoryFinished(IabResult result, Inventory inventory)
 The above example assumes you have setup **onIabPurchaseFinished** and **onQueryInventoryFinished** to called on the correct events.
 
 **Price (cents) and the currency ISO 4217 format**<br>
-The amount is an integer with the price cent value. Basically this means multiplying the retrieved price with 100. Also the currency has to conform to the ISO 4217 format. Make sure the price is in cents and that the currency strings are returned as required.
+The amount is an integer with the price cent value. Also the currency has to conform to the ISO 4217 format. Make sure the price is in cents and that the currency strings are returned as required.
 
 <br>
 > :information_source:  
