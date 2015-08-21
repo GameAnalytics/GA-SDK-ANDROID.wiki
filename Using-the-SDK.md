@@ -25,6 +25,7 @@ GAPlatform.initializeWithActivity(this);
 > :warning:
 > If your game/application supports devices with API level lower than 14 you need to add this code to your application inside your Activity class, as registering callbacks for pausing/resuming/stopping the application cannot be done automatically. This will affect for example session lengths:
 
+
 ``` java
 @Override
 protected void onResume()
