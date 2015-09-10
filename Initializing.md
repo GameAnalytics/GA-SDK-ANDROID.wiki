@@ -10,7 +10,7 @@ GameAnalytics.initializeWithGameKey("[game key]", "[secret key]");
 > Head over [here](http://go.gameanalytics.com/signup) and register your game at the GameAnalytics website!
 
 <br>
-Below is a common example of the code placed in your main activity class.
+Below is a common example of the code placed in the main activity class.
 
 ``` java 
 package your.package.here;
