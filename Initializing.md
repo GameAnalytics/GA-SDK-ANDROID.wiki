@@ -1,6 +1,6 @@
 To initialize the SDK you have two options:
 
-**1)** From version 2.1.0 of the SDK we recommend that you call this method to initialize, using the apps main **activity**, and the **game key** and **game secret** for your game. 
+**1)** Since version 2.1.0 of the SDK we recommend that you call this method to initialize, using the apps main **activity**, and the **game key** and **game secret** for your game. 
 
 ``` java
 // Initialize
