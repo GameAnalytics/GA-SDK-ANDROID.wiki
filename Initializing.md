@@ -43,11 +43,6 @@ public class MainActivity extends Activity
     {
         // ... other code from your project ...
 
-        GAPlatform.initializeWithActivity(this);
-
-        // Configure engine version
-        GameAnalytics.configureEngineVersion("android 1.0.0");
-
         // Enable log
         GameAnalytics.setEnabledInfoLog(true);
         GameAnalytics.setEnabledVerboseLog(true);
@@ -83,7 +78,7 @@ public class MainActivity extends Activity
         GameAnalytics.configureBuild("0.1.0");
 
         // Initialize
-        GameAnalytics.initializeWithGameKey("[game key]", "[secret key]");
+        GameAnalytics.initializeWithGameKey(this, "[game key]", "[secret key]");
 
         // ... other code from your project ...
     }
