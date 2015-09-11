@@ -14,7 +14,7 @@ GameAnalytics.initializeWithGameKey(activity, "[game key]", "[secret key]");
 GameAnalytics.initializeWithGameKey("[game key]", "[secret key]");
 ```
 
-Note that if you use option **2** you **MUST** call this inside your Activity class in the **onCreate** method, before calling any of functions described under **configuration** and before calling **initializeWithGameKey** or any other GameAnalytics function:
+Note that if you use option **2** you **MUST** call the following function inside your Activity class in the **onCreate** method, before calling any of functions described under **configuration** and before calling **initializeWithGameKey** or any other GameAnalytics function:
 ``` java
 GAPlatform.initializeWithActivity(this);
 ```
