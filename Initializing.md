@@ -1,13 +1,13 @@
 To initialize the SDK you have two options:
 
-**1)** Since version 2.1.0 of the SDK we recommend that you call this method to initialize, using the apps main **activity**, and the **game key** and **game secret** for your game. 
+**1)** Since version 2.1.0 of the SDK we recommend that you call this function to initialize, using the apps main **activity**, and the **game key** and **game secret** for your game. 
 
 ``` java
 // Initialize
 GameAnalytics.initializeWithGameKey(activity, "[game key]", "[secret key]");
 ``` 
 
-**2)** Alternatively you can use this method to initialize the SDK, using the **game key** and **game secret** for your game.
+**2)** Alternatively you can use this function to initialize the SDK, using the **game key** and **game secret** for your game.
 
 ``` java
 // Initialize
