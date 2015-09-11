@@ -16,12 +16,6 @@ import com.gameanalytics.sdk.*;
 ```
 
 <br>
-Before calling the **configuration** and **initialization** you need to call this inside your Activity class in the **onCreate** method:
-``` java
-GAPlatform.initializeWithActivity(this);
-```
-
-<br>
 > :warning:  
 > If your game/application supports devices with API level lower than 14 **you need to add this code to your application** inside your Activity class, as registering callbacks for pausing/resuming/stopping the application cannot be done automatically. This will affect for example session lengths.
 
