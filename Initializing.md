@@ -1,9 +1,23 @@
-Call this method to initialize using the **game key** and **game secret** for your game. 
+To initialize the SDK you have two options:
+
+**1)** From version 2.1.0 of the SDK we recommend that you call this method to initialize, using the apps main **activity**, and the **game key** and **game secret** for your game. 
+
+``` java
+// Initialize
+GameAnalytics.initializeWithGameKey(activity, "[game key]", "[secret key]");
+``` 
+
+**2)** Alternatively you can use this method to initialize the SDK, using the **game key** and **game secret** for your game.
 
 ``` java
 // Initialize
 GameAnalytics.initializeWithGameKey("[game key]", "[secret key]");
-``` 
+```
+
+Note that if you use option **2** you **MUST** call this inside your Activity class in the **onCreate** method, before calling any of functions described under **configuration** and before calling **initializeWithGameKey** or any other GameAnalytics function:
+``` java
+GAPlatform.initializeWithActivity(this);
+```
 
 >:bulb:  
 > Don't have any keys yet?<br>
