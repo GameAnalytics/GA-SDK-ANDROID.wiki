@@ -47,8 +47,7 @@ dependencies {
 ```
 
 >:bulb:
-> WRITE_EXTERNAL_STORAGE is not needed anymore when using v2.3.1 and above. On API Level 19 and above context.getExternalCacheDir() is used (or else context.getCacheDir() if no external is available). If you want to use context.getExternalCacheDir() for API Level 18 and below you have to add the write permission or else it will just use context.getCacheDir().
-
+> WRITE_EXTERNAL_STORAGE is not needed anymore when using v2.3.1 and above. On API Level 19 and above context.getExternalCacheDir() is used (or else context.getCacheDir() if no external storage is available). If you want to use context.getExternalCacheDir() for API Level 18 and below you have to add the write permission or else it will just use context.getCacheDir().
 
 <br>
 Now you are ready to write some code!
