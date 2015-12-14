@@ -15,5 +15,10 @@ Unzip the files and add all files inside the GA folder your Android Studio proje
 - **NAME_OF_MODULE/libs/gameanalytics.jar**  
   Java interface to JNI library.
 
+For the beta version, add all files inside the "GA beta" folder.
+
+- **NAME_OF_MODULE/libs/gameanalytics.jar**  
+  Java library.
+
 <br><br>
 [**NEXT &nbsp;→**](Configure Android Studio)
