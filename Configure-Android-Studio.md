@@ -42,6 +42,11 @@ dependencies {
 ```
 
 <br>
+Add the following line along with your activity entry, to avoid getting the activity destroyed and created each the screen orientation changes (if your game allows that) which will create a new session each time:
+```xml
+android:configChanges="orientation|screenSize|keyboardHidden"
+```
+<br>
 ```xml
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
 ```
