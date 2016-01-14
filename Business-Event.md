@@ -34,7 +34,7 @@ currency         | string  | Currency code in ISO 4217 format. | USD
 amount           | integer | Amount in **cents**. | 99 is 0.99$
 itemType         | string  | The type / category of the item. | GoldPacks
 itemId           | string  | Specific item bought. | 1000GoldPack
-cartType         | string  | The game location of the purchase. | EndOfLevel
+cartType         | string  | The game location of the purchase. <br>Max 10 unique values. | EndOfLevel
 receipt          | base64 string  | The transaction receipt. Null allowed. | null
 store            | string  | App store used. Can only be google_play at the moment. | google_play
 signature        | base64 string  | The transaction receipt signature. Null allowed. | null
