@@ -35,7 +35,7 @@ dependencies {
 }
 ```
 
-**AndroidManifest.xml**
+**AndroidManifest.xml (only for jar)**
 ```xml
 
 <!-- Rest of AndroidManifest.xml -->
