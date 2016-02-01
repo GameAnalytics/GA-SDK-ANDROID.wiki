@@ -3,14 +3,16 @@ To use the SDK in Android Studio it is required to install **Google Play Service
 **build.gradle**
 ```yaml
 android {
-    compileSdkVersion 22
+    compileSdkVersion 23
     // (more Android stuff)
 }
 
 dependencies {
     //... (other dependencies)
 
-    compile 'com.google.android.gms:play-services:7.5.0'
+    compile 'com.google.android.gms:play-services-basement:8.3.0'
+    compile 'com.google.android.gms:play-services-ads:8.4.0'
+    compile 'com.android.support:appcompat-v7:23.1.1'
 
     //... (other dependencies)
 }
