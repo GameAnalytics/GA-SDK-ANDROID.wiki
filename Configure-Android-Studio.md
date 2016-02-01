@@ -1,4 +1,4 @@
-To use the SDK in Android Studio it is required to install **Google Play Services** from the Android SDK manager (it is listed under the 'Extra' folder) and make sure to add its dependencies to the app module's **build.gradle** and the app's **AndroidManifest.xml**. Also make sure **compileSdkVersion** is set to 22 in the app module's **build.gradle**. Also remember to add permissions as seen in the code sample for **AndroidManifest.xml** (billing is only needed if IAP is used).
+To use the SDK in Android Studio it is required to install **Google Play Services** from the Android SDK manager (it is listed under the 'Extra' folder) and make sure to add its dependencies to the app module's **build.gradle** and the app's **AndroidManifest.xml**. Also make sure **compileSdkVersion** is set to 23 in the app module's **build.gradle**. Also remember to add permissions as seen in the code sample for **AndroidManifest.xml** (billing is only needed if IAP is used).
 
 **build.gradle**
 ```yaml
