@@ -18,6 +18,23 @@ dependencies {
 }
 ```
 
+**build.gradle (using aar)**
+```yaml
+android {
+    compileSdkVersion 23
+    // (more Android stuff)
+}
+
+dependencies {
+    //... (other dependencies)
+
+    compile project(':gameanalytics')
+    // assuming you have imported the aar and used 'gameanalytics' for its module name
+
+    //... (other dependencies)
+}
+```
+
 **AndroidManifest.xml**
 ```xml
 
