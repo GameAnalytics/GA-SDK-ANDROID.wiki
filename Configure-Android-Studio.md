@@ -30,6 +30,7 @@ dependencies {
 
     compile project(':gameanalytics')
     // assuming you have imported the aar and used 'gameanalytics' for its module name
+    compile 'com.android.support:appcompat-v7:23.1.1'
 
     //... (other dependencies)
 }
