@@ -79,7 +79,8 @@ Here is an example of an activity entry inside the AndroidManifest.xml
             <action android:name="android.intent.action.MAIN" />
             <category android:name="android.intent.category.LAUNCHER" />
         </intent-filter>
-</activity>```
+</activity>
+```
 
 <br>
 Now you are ready to write some code!
