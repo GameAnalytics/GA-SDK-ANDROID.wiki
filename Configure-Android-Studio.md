@@ -44,6 +44,7 @@ dependencies {
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
 <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="18" />
 
 <application
     android:allowBackup="true"
@@ -70,9 +71,6 @@ android:configChanges="orientation|screenSize|keyboardHidden"
 ```xml
 <uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
 ```
-
->:bulb:
-> WRITE_EXTERNAL_STORAGE is not needed anymore when using v2.3.1 and above. On API Level 19 and above context.getExternalCacheDir() is used (or else context.getCacheDir() if no external storage is available). If you want to use context.getExternalCacheDir() for API Level 18 and below you have to add the write permission or else it will just use context.getCacheDir().
 
 <br>
 Now you are ready to write some code!
