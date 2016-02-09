@@ -62,15 +62,24 @@ dependencies {
 <!-- Rest of AndroidManifest.xml -->
 ```
 
-<br>
-Add the following line along with your activity entry, to avoid getting the activity destroyed and created each the screen orientation changes (if your game allows that) which will create a new session each time:
+### Orientation change configuration
+If your game can change orientation then each time the orientation changes it will cause the activity to destroy and be recreated. This will **create a new session** in the SDK. To avoid this it is **very important** to add the following line along with your activity entry in the AndroidManifest.xml file
+
 ```xml
 android:configChanges="orientation|screenSize|keyboardHidden"
 ```
-<br>
+
+Here is an example of an activity entry inside the AndroidManifest.xml
 ```xml
-<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" />
-```
+<activity
+    android:name=".MainActivity"
+    android:configChanges="orientation|screenSize|keyboardHidden"
+    android:label="@string/app_name" >
+        <intent-filter>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent-filter>
+</activity>```
 
 <br>
 Now you are ready to write some code!
