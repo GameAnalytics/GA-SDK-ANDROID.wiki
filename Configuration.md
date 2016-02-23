@@ -14,6 +14,17 @@ Build is used to specify the current version of your game. Specify it using a st
 ```
 
 <br>
+**User id**
+
+The SDK will automatically generate a user id and this is perfectly fine for almost all cases. Sometimes it is useful to supply this user_id manually - for example if you download raw data for processing and need to match your internal user id (could be a database index on your user table) to the data collected through GameAnalytics. 
+
+
+Note that if you introduce this into a game that is already deployed (using the automatic id) it will start counting existing users as **new users** and your metrics will be affected. Use this from the start of the app lifetime. 
+
+``` java
+ GameAnalytics.configureUserId("user1234567879");
+```
+<br>
 **Specifying allowed values**
 
 For certain types it is required to define a whitelist containing possible unique values during the configuration phase. When the SDK is being used (after initialization) **only the specified values** will be allowed. **20** values are allowed for each list.
