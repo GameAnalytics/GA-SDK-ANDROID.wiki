@@ -44,5 +44,9 @@ GameAnalytics.configureAvailableCustomDimensions01("ninja", "samurai");
 GameAnalytics.configureAvailableCustomDimensions02("whale", "dolphin");
 GameAnalytics.configureAvailableCustomDimensions03("horde", "alliance");
 ```
+<br>
+>:information_source:  
+> Each **resource currency** string should only contain [A-Za-z] characters.  
+
 <br><br>
 [**NEXT &nbsp;→**](Initializing)
