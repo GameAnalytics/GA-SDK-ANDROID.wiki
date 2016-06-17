@@ -12,13 +12,13 @@ Unzip the files and add all files inside the GA/jar folder your Android Studio p
 Unzip the files and import the **gameanalytics.aar** inside the GA/aar folder and import it by doing File->New->New Module...->Import .JAR/.AAR Package and the select the .aar file where you downloaded it to and give it subproject name like 'gameanalytics' for example.
 
 ####Using Maven repository
-Add this to your repositories:
+Add this to your repositories (inside the project build.gradle):
 
 ``` gradle
 maven { url 'http://maven.gameanalytics.com/release' }
 ```
 
-and add this to your dependencies:
+and add this to your dependencies (inside the app build.gradle):
 
 ``` gradle
 compile 'com.gameanalytics.sdk:gameanalytics-android:3.2.2'
