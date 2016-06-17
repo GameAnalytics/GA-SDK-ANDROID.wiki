@@ -21,7 +21,7 @@ maven { url 'http://maven.gameanalytics.com/release' }
 and add this to your dependencies (inside the app build.gradle):
 
 ``` gradle
-compile 'com.gameanalytics.sdk:gameanalytics-android:3.2.2'
+compile 'com.gameanalytics.sdk:gameanalytics-android:3.2.2' (use latest version instead version number in this example)
 ```
 
 <br><br>
