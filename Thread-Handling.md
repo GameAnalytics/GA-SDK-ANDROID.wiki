@@ -5,7 +5,6 @@ The queue will execute each task sequentially. If the SDK add several tasks to t
 Consider this example with 3 calls.
 
 ``` java
-TODO
 // Configure build version
 GameAnalytics.configureBuild("alpha 0.1.0");
 // Initialize
