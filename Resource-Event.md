@@ -6,31 +6,31 @@ Resource events are used to register the flow of your in-game economy (virtual c
 
 **source** (add) Gem currency from an in-app purchase.
 ``` java
-GameAnalytics.addResourceEventWithFlowType(GAResourceFlowType.GAResourceFlowTypeSource, "Gems", 400, "IAP", "Coins400");
+GameAnalytics.addResourceEventWithFlowType(GAResourceFlowType.Source, "Gems", 400, "IAP", "Coins400");
 ````
 
 **sink** (subtract) Gem currency to buy an item.
 ``` java
-GameAnalytics.addResourceEventWithFlowType(GAResourceFlowType.GAResourceFlowTypeSink, "Gems", 400, "Weapons", "SwordOfFire");
+GameAnalytics.addResourceEventWithFlowType(GAResourceFlowType.Sink, "Gems", 400, "Weapons", "SwordOfFire");
 ````
 
 **sink** (subtract) Gem currency to **source** (buy) some amount of another virtual currency (BeamBooster).
 ``` java
-GameAnalytics.addResourceEventWithFlowType(GAResourceFlowType.GAResourceFlowTypeSink, "Gems", 100, "Boosters", "BeamBooster5Pack");
+GameAnalytics.addResourceEventWithFlowType(GAResourceFlowType.Sink, "Gems", 100, "Boosters", "BeamBooster5Pack");
 
-GameAnalytics.addResourceEventWithFlowType(GAResourceFlowType.GAResourceFlowTypeSource, "BeamBooster", 5, "Gems", "BeamBooster5Pack");
+GameAnalytics.addResourceEventWithFlowType(GAResourceFlowType.Source, "BeamBooster", 5, "Gems", "BeamBooster5Pack");
 ````
 
 **sink** (subtract) 3 BeamBooster currency that were used during a level.
 ``` java
-GameAnalytics.addResourceEventWithFlowType(GAResourceFlowType.GAResourceFlowTypeSink, "BeamBooster", 3, "Gameplay", "BeamBooster5Pack");
+GameAnalytics.addResourceEventWithFlowType(GAResourceFlowType.Sink, "BeamBooster", 3, "Gameplay", "BeamBooster5Pack");
 ```
 
 <br>
 
 Field         | Type    | Description | Example
 :------------ | :------- | :------------- | :-----------
-flowType      | enum    | A defined enum for sourcing and sinking resources. | GAResourceFlowType.GAResourceFlowTypeSink
+flowType      | enum    | A defined enum for sourcing and sinking resources. | GAResourceFlowType.Sink
 currency      | string  | The resource type/currency to track. Has to be one of the [configured available resource currencies](Configuration).<br>This string can only contain [A-Za-z] characters. | Gems, BeamBoosters, Coins
 amount        | float   | Amount sourced or sinked. 0 or negative numbers are not allowed. | 100.0
 itemType      | string  | For **sink** events it can describe an item category you are buying (Weapons) or a place (Gameplay) the currency was consumed. For **source** events it can describe how the currency was gained. For example "IAP" (for in-app purchase) or from using another currency (Gems). Has to be one of the [configured available itemTypes](Configuration). | Weapons, IAP, Gameplay, Boosters 
