@@ -1,4 +1,4 @@
-For the Android platform  a C++ library is used containing logic for submitting events and queing. Almost every piece of this code is run using a dedicated low-priority serial thread queue to avoid UI lag or sudden performance spikes.
+For the Android platform  a java library is used containing logic for submitting events and queing. Almost every piece of this code is run using a dedicated low-priority serial thread queue to avoid UI lag or sudden performance spikes.
 
 The queue will execute each task sequentially. If the SDK add several tasks to the queue then each will be executed in turn. A task could be adding an event or submitting all queued events.
 
