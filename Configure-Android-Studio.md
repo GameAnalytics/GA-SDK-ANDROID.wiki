@@ -43,8 +43,6 @@ dependencies {
 
 <uses-permission android:name="android.permission.INTERNET" />
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
-<uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
-<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE" android:maxSdkVersion="18" />
 
 <application
     android:allowBackup="true"
@@ -61,6 +59,8 @@ dependencies {
 
 <!-- Rest of AndroidManifest.xml -->
 ```
+
+READ_EXTERNAL_STORAGE and WRITE_EXTERNAL_STORAGE permissions are optional. If the user's device had Android API level 19 (Kitkat) or above, the SDK will try use **context.getExternalCacheDir()** if it exists to store its internal database as the database can reach up to 10MB if the user keeps being offline for longer periods of time while playing to still be able to send the events when the user is back online. If the device is less than Android API level 19 (Kitkat) but READ_EXTERNAL_STORAGE and WRITE_EXTERNAL_STORAGE permissions have been added the SDK will also try to use **context.getExternalCacheDir()**. If the none of the previous mentioned conditions have been met, then **context.getCacheDir()** will be used for storage of the internal database.
 
 ### Orientation change configuration
 If your game can change orientation then each time the orientation changes it will cause the activity to destroy and be recreated. This will **create a new session** in the SDK. To avoid this it is **very important** to add the following line along with your activity entry in the AndroidManifest.xml file
