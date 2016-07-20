@@ -91,7 +91,7 @@ It will generate a new session and start the event queue submitting events.
 
 <br>
 > :warning: 
-> Remember you still need to initialize the SDK which automatically start the first session.
+> <br>Remember you still need to initialize the SDK which automatically start the first session.
 
 <br><br>
 [**NEXT &nbsp;→**](Configuration)
