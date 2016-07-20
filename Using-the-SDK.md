@@ -60,7 +60,7 @@ GameAnalytics.setEnabledManualSessionHandling(true);
 ```
 
 <br>
-####endSession()
+###endSession()
 To end the current session, call this:
 
 ``` java 
@@ -75,7 +75,7 @@ This will end a session if:
 It will send a required **session_end** event automatically and then stop the event queue submitting events.
 
 <br>
-####startSession()
+###startSession()
 To start a new session, call this:
 
 ``` java 
