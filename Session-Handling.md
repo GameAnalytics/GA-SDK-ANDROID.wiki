@@ -6,7 +6,7 @@ By default the SDK will handle session start/end **automatically**, but it is al
 
 <br>
 ##Automatic session handling
-The automatic session handling will track the time the user is spending focused time in your game - from game launch to the user leaving the game.
+The automatic session handling will track the focused time the user is spending in your game - from game launch to the user leaving the game.
 
 **session start**  
 On Android a new session will start **once the game is launched** or when the app is **resuming** if there is no current session.
