@@ -29,6 +29,10 @@ GameAnalytics.setEnabledManualSessionHandling(true);
 
 You will then need to call **endSession** and **startSession** at the appropriate times.  
 
+> :warning: 
+> <br>With manual session handling it is recommended to also call **endSession** when the game activity event **onStop** is fired. This will ensure a correct session close when users click the home or on/off button.  
+
+
 <br>
 ###endSession()  
 
