@@ -1,22 +1,22 @@
-To initialize the SDK you have two options:
+To initialize the SDK you have two options.
 
-<br>
-**1)** Since version 2.1.0 of the SDK we recommend that you call this function to initialize, using the apps **main activity**, and the **game key** and **game secret** for your game. 
+###With activity
+Since version **2.1.0** of the SDK we recommend that you call this function to initialize, using the apps **main activity**, and the **game key** and **game secret** for your game. 
 
 ``` java
 // Initialize
 GameAnalytics.initializeWithGameKey(activity, "[game key]", "[secret key]");
 ``` 
 
-<br>
-**2)** Alternatively you can use this function to initialize the SDK, using the **game key** and **game secret** for your game.
+###Without activity calling it separately 
+Alternatively you can use this function to initialize the SDK, using the **game key** and **game secret** for your game.
 
 ``` java
 // Initialize
 GameAnalytics.initializeWithGameKey("[game key]", "[secret key]");
 ```
 
-Note that if you use option **2** you **MUST** call the following function inside your Activity class in the **onCreate** method, before calling any of the **configuration** functions and before calling **initializeWithGameKey** or any other GameAnalytics function:
+Using this approach you **MUST** call the following function inside your Activity class in the **onCreate** method, before calling any of the **configuration** functions and before calling **initializeWithGameKey** or any other GameAnalytics function:
 ``` java
 GAPlatform.initializeWithActivity(this);
 ```
