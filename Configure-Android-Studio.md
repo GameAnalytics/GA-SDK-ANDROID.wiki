@@ -3,16 +3,16 @@ To use the SDK in Android Studio it is required to install **Google Play Service
 **build.gradle (using jar)**
 ```gradle
 android {
-    compileSdkVersion 23
+    compileSdkVersion 24
     // (more Android stuff)
 }
 
 dependencies {
     //... (other dependencies)
 
-    compile 'com.google.android.gms:play-services-basement:8.4.0'
-    compile 'com.google.android.gms:play-services-ads:8.4.0'
-    compile 'com.android.support:appcompat-v7:23.1.1'
+    compile 'com.google.android.gms:play-services-basement:9.4.0'
+    compile 'com.google.android.gms:play-services-ads:9.4.0'
+    compile 'com.android.support:appcompat-v7:24.2.0'
 
     //... (other dependencies)
 }
@@ -21,7 +21,7 @@ dependencies {
 **build.gradle (using aar)**
 ```gradle
 android {
-    compileSdkVersion 23
+    compileSdkVersion 24
     // (more Android stuff)
 }
 
@@ -30,7 +30,7 @@ dependencies {
 
     compile project(':gameanalytics')
     // assuming you have imported the aar and used 'gameanalytics' for its module name
-    compile 'com.android.support:appcompat-v7:23.1.1'
+    compile 'com.android.support:appcompat-v7:24.2.0'
 
     //... (other dependencies)
 }
