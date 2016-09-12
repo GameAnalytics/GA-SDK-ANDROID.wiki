@@ -2,7 +2,8 @@ By default the SDK will handle session start/end **automatically**, but it is al
 
 <br>
 > :warning: 
-> <br>Be aware that the initialization will **always** automatically start the first session even with manual session handling.
+> <br>Be aware that the initialization will **always** automatically start the first session even with manual session handling. **If you are using ads** in your game there is a big possibility that the onPause() and onStop() events will be triggered when the ads are showing which will interfere with the session length for information on how to fix this to look 
+
 
 <br>
 ##Automatic session handling
