@@ -60,7 +60,23 @@ This will start a new session if:
 If a current session is active then it will **end the current session and start a new one**.  
 
 ###Handling ads and preserve correct session length
+Ads will most likely trigger onPause() and onStop() which will interfere with the session length of the game. To prevent this you need to use manual session handling at least when you are about to show ads. Here is an example using AdColony but it should easily apply to ad SDKs with the own events surrounding the ad (on showing and on finished ad):
 
+``` java
+@Override
+public void onAdColonyAdAttemptFinished(AdColonyAd ad)
+{
+    GameAnalytics.setEnabledManualSessionHandling(true);
+}
+
+@Override
+public void onAdColonyAdAttemptFinished(AdColonyAd ad)
+{
+    GameAnalytics.setEnabledManualSessionHandling(false);
+}
+```
+
+If you are already using manual session handling from the beginning of your game then you don't need to worry about this.
 
 <br>
 ## Behind the scenes
