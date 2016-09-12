@@ -59,6 +59,9 @@ This will start a new session if:
 
 If a current session is active then it will **end the current session and start a new one**.  
 
+###Handling ads and preserve correct session length
+
+
 <br>
 ## Behind the scenes
 This is what happens when the session is starting or ending.  
