@@ -55,31 +55,13 @@ public class MainActivity extends Activity
         GameAnalytics.setEnabledVerboseLog(true);
 
         // Configure available virtual currencies and item types
-        StringVector currencies = new StringVector();
-        currencies.add("gems");
-        currencies.add("gold");
-        GameAnalytics.configureAvailableResourceCurrencies(currencies);
-
-        StringVector itemTypes = new StringVector();
-        itemTypes.add("boost");
-        itemTypes.add("lives");
-        GameAnalytics.configureAvailableResourceItemTypes(itemTypes);
+        GameAnalytics.configureAvailableResourceCurrencies("gems", "gold");
+        GameAnalytics.configureAvailableResourceItemTypes("boost", "lives");
 
         // Configure available custom dimensions
-        StringVector customDimension01 = new StringVector();
-        customDimension01.add("ninja");
-        customDimension01.add("samurai");
-        GameAnalytics.configureAvailableCustomDimensions01(customDimension01);
-
-        StringVector customDimension02 = new StringVector();
-        customDimension02.add("whale");
-        customDimension02.add("dolphin");
-        GameAnalytics.configureAvailableCustomDimensions02(customDimension02);
-
-        StringVector customDimension03 = new StringVector();
-        customDimension03.add("horde");
-        customDimension03.add("alliance");
-        GameAnalytics.configureAvailableCustomDimensions03(customDimension03);
+        GameAnalytics.configureAvailableCustomDimensions01("ninja", "samurai");
+        GameAnalytics.configureAvailableCustomDimensions02("whale", "dolphin");
+        GameAnalytics.configureAvailableCustomDimensions03("horde", "alliance");
 
         // Configure build version
         GameAnalytics.configureBuild("0.1.0");
