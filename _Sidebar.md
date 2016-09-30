@@ -38,4 +38,3 @@ HOW DOES IT WORK?
 - [Event Queue](Event Queue)   
 - [Thread Handling](Thread Handling)
 - [There is more!](There is more!)   
-<hr>
