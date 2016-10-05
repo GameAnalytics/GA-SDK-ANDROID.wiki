@@ -10,8 +10,7 @@ android {
 dependencies {
     //... (other dependencies)
 
-    compile 'com.google.android.gms:play-services-basement:9.4.0'
-    compile 'com.google.android.gms:play-services-ads:9.4.0'
+    compile 'com.google.android.gms:play-services-base:9.4.0'
     compile 'com.android.support:appcompat-v7:24.2.0'
 
     //... (other dependencies)
