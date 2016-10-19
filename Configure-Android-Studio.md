@@ -59,6 +59,32 @@ dependencies {
 <!-- Rest of AndroidManifest.xml -->
 ```
 
+###Using Maven
+### build.gradle
+
+Add the following to the repository section. 
+
+``` gradle
+maven { url 'http://maven.gameanalytics.com/release' }
+```
+
+In the same file you should make sure the following settings are at least supporting **version 23** for your app.  
+
+``` gradle
+compileSdkVersion 24
+buildToolsVersion "24.0.2"
+targetSdkVersion 24
+```
+
+<br>
+### proj.android-studio/app/build.gradle
+In the **[PROJECT_ROOT_FOLDER]/proj.android-studio/app/build.gradle** file add the following to the dependencies section.
+
+``` gradle
+// use latest version instead version number in this example
+compile 'com.gameanalytics.sdk:gameanalytics-android:3.2.4'
+```
+
 ###Storage permissions
 **READ_EXTERNAL_STORAGE** and **WRITE_EXTERNAL_STORAGE** permissions are optional. If the user's device has Android API level 19 (Kitkat) or above, the SDK will try use **context.getExternalCacheDir()** (if it exists) to store its internal database, as the database can reach up to 10MB if the user keeps being offline for longer periods of time while playing to still be able to send the events when the user is back online. If the device is less than Android API level 19 (Kitkat) but if **READ_EXTERNAL_STORAGE** and **WRITE_EXTERNAL_STORAGE** permissions have been added the SDK will also try to use **context.getExternalCacheDir()**. If the none of the previous mentioned conditions have been met, then **context.getCacheDir()** will be used for storage of the internal database.
 
