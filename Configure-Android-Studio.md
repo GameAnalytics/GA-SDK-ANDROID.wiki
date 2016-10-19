@@ -60,15 +60,13 @@ dependencies {
 ```
 
 ###Using Maven
-### build.gradle
-
-Add the following to the repository section. 
+In the project build.gradle file add the following to the repository section. 
 
 ``` gradle
 maven { url 'http://maven.gameanalytics.com/release' }
 ```
 
-In the same file you should make sure the following settings are at least supporting **version 23** for your app.  
+In the same file you should make sure the following settings are at least supporting **version 24** for your app.  
 
 ``` gradle
 compileSdkVersion 24
@@ -77,12 +75,11 @@ targetSdkVersion 24
 ```
 
 <br>
-### proj.android-studio/app/build.gradle
-In the **[PROJECT_ROOT_FOLDER]/proj.android-studio/app/build.gradle** file add the following to the dependencies section.
+In the application build.gradle file add the following to the dependencies section.
 
 ``` gradle
 // use latest version instead version number in this example
-compile 'com.gameanalytics.sdk:gameanalytics-android:3.2.4'
+compile 'com.gameanalytics.sdk:gameanalytics-android:3.4.2'
 ```
 
 ###Storage permissions
