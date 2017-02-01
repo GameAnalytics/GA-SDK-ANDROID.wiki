@@ -105,6 +105,15 @@ Here is an example of an activity entry inside the AndroidManifest.xml
 </activity>
 ```
 
+###Optional fallback option for identifier (IMEI)
+You have the option to enable IMEI as a fallback option for device identifier if you know some of your users' device don't have Google AID or Android ID available (which is used as device identifiers). This is most relevant for some Chinese devices, but this option requires you to add the following permission to the manifest file:
+
+``` xml
+<uses-permission android:name="android.permission.READ_PHONE_STATE"/>
+```
+
+Note since Android v6.0+ this permission has been marked as dangerous and therefore on these devices it is required to explicit ask the user for his or her permission via pop-up dialogue which will be shown once for the user to allow or deny the required permission.
+
 <br>
 Now you are ready to write some code!
 
