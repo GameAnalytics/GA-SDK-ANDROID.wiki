@@ -16,6 +16,13 @@ GameAnalytics.setCustomDimension02("dolphin");
 GameAnalytics.setCustomDimension03("horde");
 ```
 
+To reset a set custom dimension simply set it to empty string or null:
+``` java
+GameAnalytics.setCustomDimension01("");
+GameAnalytics.setCustomDimension02(null);
+GameAnalytics.setCustomDimension03("");
+```
+
 Field            | Type    | Description | Example
 :---------------- | :------- | :------------- | :-----------
 customDimension  | string  | One of the available dimension values set in the [configuration phase](Configuration). Will persist cross session. Set to nil to reset. | ninja
