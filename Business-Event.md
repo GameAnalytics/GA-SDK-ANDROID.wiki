@@ -43,7 +43,7 @@ signature        | base64 string  | The transaction receipt signature. Null allo
 <br>
 If the receipt/signature is **null** (or is an invalid receipt) then it will be submitted to the GA server but will register as **not validated**. 
 
-###Android json receipt contents
+###Receipt json schema
 
 ```
 {
