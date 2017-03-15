@@ -41,5 +41,6 @@ Troubleshooting example.
 
 ```
 
-<br><br>
-[**NEXT &nbsp;→**](Verify Implementation)
+&nbsp;
+
+[**NEXT &nbsp;→**](Verify-Implementation)
