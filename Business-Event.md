@@ -6,12 +6,13 @@ Business events are used to track (and validate) real-money transactions.
 >  
 > GameAnalytics provide the option of **receipt validation** for each purchase sent to GA servers. This process can ensure that revenue metrics reflect the actual spending in your game.  
 
-<br>
->:warning: <br>
+&nbsp;
+
+>:warning:   
 > Some configuration is needed before receipt validation will be active.  
 > Read information about validation and requirements for different platforms [here](http://www.gameanalytics.com/docs/purchase-validation). 
   
-<br>
+
 Business event with receipt
 -------------------------
 When submitting a Business Event supply the following from the IAP procedure.
@@ -20,13 +21,14 @@ When submitting a Business Event supply the following from the IAP procedure.
 
 Read more about retrieving these needed fields at the Google documentation [here](http://developer.android.com/google/play/billing/billing_reference.html).
 
-<br>
+&nbsp;
+
 Add a business event when an in-app purchase is completed.
 ``` java
 GameAnalytics.addBusinessEventWithCurrency("USD", 1000, "item", "id", "cart", "[receipt]", "google_play", "[signature]");
 ```
 
-<br>
+&nbsp;
 
 Field            | Type    | Description | Example
 :--------------- | :------ | :------------- | :----------
@@ -39,11 +41,11 @@ receipt          | base64 string  | The transaction receipt. Null allowed. | nul
 store            | string  | App store used. Can only be google_play at the moment. | google_play
 signature        | base64 string  | The transaction receipt signature. Null allowed. | null
 
+&nbsp;
 
-<br>
 If the receipt/signature is **null** (or is an invalid receipt) then it will be submitted to the GA server but will register as **not validated**. 
 
-###Receipt json schema
+### Receipt json schema
 
 ```
 {
@@ -56,12 +58,14 @@ If the receipt/signature is **null** (or is an invalid receipt) then it will be 
 }
 ```
 
-<br>
+&nbsp;
+
 Example: Correct receipt information
 -------------------------
 It is possible to use code frameworks that handle IAP flow and of course every is done a bit differently This code example uses the sample code included in Android SDK (found under **android_sdk_folder/extras/google/play_billing/samples/TrivialDrive/src/com/example/android/trivialdrivesample/util** assumes you have downloaded Google Play Billing). First of all the SkuDetails class has been modified slightly in this exampåle to expose all information needed:
 
-<br>
+&nbsp;
+
 ``` java
 public class SkuDetails {
     String mItemType;
@@ -130,15 +134,18 @@ public void onQueryInventoryFinished(IabResult result, Inventory inventory)
 }
 ```
 
-<br>
+&nbsp;
+
 The above example assumes you have setup **onIabPurchaseFinished** and **onQueryInventoryFinished** to called on the correct events.
 
-**Price (cents) and the currency ISO 4217 format**<br>
+#### Price (cents) and the currency ISO 4217 format
 The amount is an integer with the price cent value. Also the currency has to conform to the ISO 4217 format. Make sure the price is in cents and that the currency strings are returned as required.
 
-<br>
+&nbsp;
+
 > :information_source:  
 > For more information regarding business events go [here](http://www.gameanalytics.com/docs/ga-data/).
 
-<br><br>
-[**NEXT &nbsp;→**](Resource Event)
+&nbsp;
+
+[**NEXT &nbsp;→**](Resource-Event)
