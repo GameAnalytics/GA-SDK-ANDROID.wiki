@@ -1,6 +1,6 @@
 To use the SDK in Android Studio it is required to install **Google Play Services** from the Android SDK manager (it is listed under the 'Extra' folder) and make sure to add its dependencies to the app module's **build.gradle** and the app's **AndroidManifest.xml**. Also make sure **compileSdkVersion** is set to 24 in the app module's **build.gradle**. Also remember to add permissions as seen in the code sample for **AndroidManifest.xml** (billing is only needed if IAP is used).
 
-**build.gradle (using jar)**
+#### build.gradle (using jar)
 ```gradle
 android {
     compileSdkVersion 24
@@ -17,7 +17,7 @@ dependencies {
 }
 ```
 
-**build.gradle (using aar)**
+#### build.gradle (using aar)
 ```gradle
 android {
     compileSdkVersion 24
@@ -35,7 +35,7 @@ dependencies {
 }
 ```
 
-**AndroidManifest.xml (only for jar)**
+#### AndroidManifest.xml (only for jar)
 ```xml
 
 <!-- Rest of AndroidManifest.xml -->
@@ -59,7 +59,7 @@ dependencies {
 <!-- Rest of AndroidManifest.xml -->
 ```
 
-###Using Maven
+### Using Maven
 In the project build.gradle file add the following to the repository section. 
 
 ``` gradle
@@ -74,7 +74,8 @@ buildToolsVersion "24.0.2"
 targetSdkVersion 24
 ```
 
-<br>
+&nbsp;
+
 In the application build.gradle file add the following to the dependencies section.
 
 ``` gradle
@@ -82,7 +83,7 @@ In the application build.gradle file add the following to the dependencies secti
 compile 'com.gameanalytics.sdk:gameanalytics-android:3.4.2'
 ```
 
-###Storage permissions
+### Storage permissions
 **READ_EXTERNAL_STORAGE** and **WRITE_EXTERNAL_STORAGE** permissions are optional. If the user's device has Android API level 19 (Kitkat) or above, the SDK will try use **context.getExternalCacheDir()** (if it exists) to store its internal database, as the database can reach up to 10MB if the user keeps being offline for longer periods of time while playing to still be able to send the events when the user is back online. If the device is less than Android API level 19 (Kitkat) but if **READ_EXTERNAL_STORAGE** and **WRITE_EXTERNAL_STORAGE** permissions have been added the SDK will also try to use **context.getExternalCacheDir()**. If the none of the previous mentioned conditions have been met, then **context.getCacheDir()** will be used for storage of the internal database.
 
 ### Orientation change configuration
@@ -105,7 +106,7 @@ Here is an example of an activity entry inside the AndroidManifest.xml
 </activity>
 ```
 
-###Optional fallback option for identifier (IMEI)
+### Optional fallback option for identifier (IMEI)
 You have the option to enable IMEI as a fallback option for device identifier if you know some of your users' device don't have Google AID or Android ID available (which is used as device identifiers). This is most relevant for some Chinese devices, but this option requires you to add the following permission to the manifest file:
 
 ``` xml
@@ -114,8 +115,8 @@ You have the option to enable IMEI as a fallback option for device identifier if
 
 Note since Android v6.0+ this permission has been marked as dangerous and therefore on these devices it is required to explicit ask the user for his or her permission via pop-up dialogue which will be shown once for the user to allow or deny the required permission.
 
-<br>
 Now you are ready to write some code!
 
-<br><br>
-[**NEXT &nbsp;→**](Using the SDK)
+&nbsp;
+
+[**NEXT &nbsp;→**](Using-the-SDK)
