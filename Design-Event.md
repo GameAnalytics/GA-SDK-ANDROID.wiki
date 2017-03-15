@@ -3,7 +3,8 @@ Every game is special. Therefore some needed events might not be covered by our 
 >:information_source:<br>
 > Please note that custom dimensions and progression filters will not be added on design and error events. Therefore you cannot (at the moment) filter by these when viewing design or error metrics.
 
-<br>
+&nbsp;
+
 To add a design event call the following method.
 ``` java
 GameAnalytics.addDesignEventWithEventId("Kill:Sword:Robot");
@@ -16,14 +17,15 @@ This will (in addition to **count**) make the **mean** and **sum** aggregation a
 GameAnalytics.addDesignEventWithEventId("BossFights:FireLord:KillTimeUsed", 234);
 ```
 
-<br>
+&nbsp;
 
 Field         | Type       | Description | Example
 :------------ |:---------- | :------------- | :------------
 eventId       | string     | The eventId is a hierarchy string that can consist of 1-5 segments separated by ':'. Each segment can have a max length of 32. | "StartGame:ClassLevel1_5", "StartGame:ClassLevel6_10"
 value         | float      | A float event tied to the eventId. Will result in sum & mean values being available. | 34.5
 
-<br>
+&nbsp;
+
 > :warning:  
 > It is important to not generate an excessive amount of unique nodes possible in the event hierarchy tree.  
 >
@@ -39,10 +41,12 @@ value         | float      | A float event tied to the eventId. Will result in s
 >  
 > The maximum amount of unique nodes generated should be around 10k.  
 
-<br>
+&nbsp;
+
 > :information_source:  
 > Please read our event guide [here](http://www.gameanalytics.com/docs/ga-data/).<br>
 > You will get the most benefit of GameAnalytics when understanding **what** and **how** to track.
 
-<br><br>
+&nbsp;
+
 [**NEXT &nbsp;→**](Using Custom Dimensions)
