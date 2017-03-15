@@ -6,19 +6,19 @@ Now we should be ready for adding code to activate the SDK!
 
 The **configuration** and **initialization** steps should be called inside the **onCreate** method of the Activity (e.g. MainActivity.java) class which is created first in the app. 
 
-<br>
 Once step 1 & 2 is done you can add events at different parts of the game code where some relevant action is happening.
 
-<br>
+&nbsp;
+
 Remember to import the GameAnalytics package whenever you need to call the SDK.
 ``` java
 import com.gameanalytics.sdk.*;
 ```
 
-<br>
+&nbsp;
+
 > :warning:  
 > If your game/application supports devices with API level lower than 14 **you need to add this code to your application** inside your Activity class, as registering callbacks for pausing/resuming/stopping the application cannot be done automatically. This will affect for example session lengths.
-
 
 ``` java
 @Override
@@ -52,5 +52,6 @@ protected void onStop()
 }
 ```
 
-<br><br>
+&nbsp;
+
 [**NEXT &nbsp;→**](Configuration)
