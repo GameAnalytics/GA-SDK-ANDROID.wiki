@@ -13,7 +13,7 @@ It is not required to use all 3 if your game does not have them.<br>
 * progression01 and progression02
 * progression01 and progression02 and progression03
 
-<br>
+&nbsp;
 
 Field         | Type     | Description | Example
 :------------ | :------- | :------------- | :-----------
@@ -23,9 +23,11 @@ progression02        | string   | Not required. Use if needed. | Stage01
 progression03        | string   | Not required. Use if needed. | Level01
 score                | integer  | An optional score when a user **completes** or **fails** a progression attempt. | 1023
 
-<br>
+&nbsp;
+
 > :information_source:  
 > For more information on the progression event go [here](http://www.gameanalytics.com/docs/ga-data/).
 
-<br><br>
-[**NEXT &nbsp;→**](Error Event)
+&nbsp;
+
+[**NEXT &nbsp;→**](Error-Event)
