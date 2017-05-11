@@ -115,7 +115,7 @@ You have the option to enable IMEI as a fallback option for device identifier if
 
 Note since Android v6.0+ this permission has been marked as dangerous and therefore on these devices it is required to explicit ask the user for his or her permission via pop-up dialogue which will be shown once for the user to allow or deny the required permission.
 
-Remember to add this to your activity class:
+Remember to add this to your activity class if you haven't handled the permission pop-up response before the SDK pops its own permission window up:
 
 ``` java
 
