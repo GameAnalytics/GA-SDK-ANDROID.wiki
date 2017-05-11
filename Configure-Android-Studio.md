@@ -115,6 +115,21 @@ You have the option to enable IMEI as a fallback option for device identifier if
 
 Note since Android v6.0+ this permission has been marked as dangerous and therefore on these devices it is required to explicit ask the user for his or her permission via pop-up dialogue which will be shown once for the user to allow or deny the required permission.
 
+Remember to add this to your activity class:
+
+``` java
+
+@Override
+public void onRequestPermissionsResult(int requestCode, String[] permissions, int[] grantResults)
+{
+    if (requestCode == GAPlatform.GA_PERMISSIONS_REQUEST_READ_PHONE_STATE)
+    {
+        GAPlatform.updatedIMEI();
+    }
+}
+
+```
+
 Now you are ready to write some code!
 
 &nbsp;
