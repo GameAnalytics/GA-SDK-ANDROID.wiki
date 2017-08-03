@@ -124,7 +124,7 @@ public void onRequestPermissionsResult(int requestCode, String[] permissions, in
 {
     if (requestCode == GAPlatform.GA_PERMISSIONS_REQUEST_READ_PHONE_STATE)
     {
-        GAPlatform.updatedIMEI();
+        GAPlatform.updateIMEI();
     }
 }
 
