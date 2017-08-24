@@ -29,7 +29,7 @@ GAPlatform.initializeWithActivity(this);
 
 
 ## Session
-Once initialize is called it will **start the first session** and automatically handle session changes based on activity events. Read more about sessions [here](Session Handling) including **manual session handling**.
+Once initialize is called it will **start the first session** and automatically handle session changes based on activity events. Read more about sessions [here](Session-Handling) including **manual session handling**.
 
 
 ## Example
