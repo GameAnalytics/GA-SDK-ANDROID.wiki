@@ -18,7 +18,7 @@ A session will end **once the game is going to homescreen** (or is not visible a
 
 It will end the session at once if the application received the **onStop** event from the **game activity**. It can also end the session if **onPause** event was received and 90 seconds have passed (sometimes only the **onPause** will trigger even though the user left the app).
 
-##Manual session handling
+## Manual session handling
 The automatic session handling only works if the game is contained in **one activity**.  
 
 It will then handle session end and start based on the events on that single activity. This behavior is common (having one activity) but some games define multiple activities and this automatic session handling will not work in an optimal way.  
